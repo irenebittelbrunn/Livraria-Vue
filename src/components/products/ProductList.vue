@@ -5,7 +5,7 @@
       <ProductCard 
         v-for="product in products" 
         :key="product.id" 
-        :product="product" 
+        :product="product"
         @add-to-cart="$emit('add-to-cart', $event)"
       />
     </div>
