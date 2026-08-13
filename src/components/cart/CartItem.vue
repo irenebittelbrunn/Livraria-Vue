@@ -1,6 +1,6 @@
 <template>
   <div class="cart-item">
-    <img :src="item.image" :alt="item.title" />
+    <img :src="item.images" :alt="item.title" />
     <div class="info">
       <h4>{{ item.title }}</h4>
       <p>{{ formatCurrency(item.price) }}</p>
